@@ -5,7 +5,7 @@ Welcome to the connect-web-logger wiki:
 * This project is meant to provide status and settings information for a Fröling PE1.
 
 Information flow:
-![overview](https://user-images.githubusercontent.com/35098523/103231230-9c586600-4937-11eb-8b42-cf23e1a74727.png)
+![online-image-editor-color](https://user-images.githubusercontent.com/35098523/103375051-6bb03200-4ad9-11eb-878d-5766f52f9290.png)
 
 
 Example output:
