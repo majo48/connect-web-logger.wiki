@@ -4,6 +4,8 @@ Welcome to the connect-web-logger wiki:
 
 * This project is meant to provide status and settings information for a Fröling PE1.
 
+* This app runs on Windows 10 (PC) or Mac 10.13 (High Sierra), tested both. 
+
 Information flow:
 ![online-image-editor-color](https://user-images.githubusercontent.com/35098523/103375051-6bb03200-4ad9-11eb-878d-5766f52f9290.png)
 
