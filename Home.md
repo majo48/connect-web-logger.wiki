@@ -9,5 +9,6 @@ Information flow:
 
 
 Example output:
-![heizen](https://user-images.githubusercontent.com/35098523/103207049-9f366500-48fd-11eb-96f5-7f7d580958a6.png)
+![heizen](https://user-images.githubusercontent.com/35098523/105711351-bc6c4c80-5f18-11eb-9a7d-4b4f4439348d.png)
+
 
