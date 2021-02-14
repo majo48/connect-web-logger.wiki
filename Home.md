@@ -2,7 +2,7 @@ Welcome to the connect-web-logger wiki:
 
 * Scraping information from your account at https://connect-web.froeling.com/#/login.
 
-* This project is meant to provide status and settings information for a Fröling PE1.
+* This project is meant to provide status and settings information for a heating with a Fröling PE1 boiler.
 
 * This app runs on Windows 10 (PC) or Mac 10.13 (High Sierra), tested both. 
 
