@@ -10,7 +10,4 @@ Information flow:
 ![online-image-editor-color](https://user-images.githubusercontent.com/35098523/103375051-6bb03200-4ad9-11eb-878d-5766f52f9290.png)
 
 
-Example output:
-![heizen](https://user-images.githubusercontent.com/35098523/105711351-bc6c4c80-5f18-11eb-9a7d-4b4f4439348d.png)
-
 
