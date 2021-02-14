@@ -6,6 +6,8 @@ Welcome to the connect-web-logger wiki:
 
 * This app runs on Windows 10 (PC) or Mac 10.13 (High Sierra), tested both. 
 
+* More information: https://woodboilers.com/wp-content/uploads/2018/02/Froling_PE1_Pellet_Boiler_2018.pdf
+
 Information flow:
 ![online-image-editor-color](https://user-images.githubusercontent.com/35098523/103375051-6bb03200-4ad9-11eb-878d-5766f52f9290.png)
 
