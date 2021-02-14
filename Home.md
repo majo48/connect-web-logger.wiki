@@ -4,7 +4,7 @@ Welcome to the connect-web-logger wiki:
 
 * This project is meant to provide status and settings information for a heating with a Fröling PE1 boiler.
 
-* This app runs on Windows 10 (PC) or Mac 10.13 (High Sierra), tested both. 
+* This app runs on Windows 10 (PC) or Mac 10.13 (High Sierra), tested both (does not run properly on Ubuntu).
 
 * More information: https://woodboilers.com/wp-content/uploads/2018/02/Froling_PE1_Pellet_Boiler_2018.pdf
 
